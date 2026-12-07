@@ -33,3 +33,12 @@ class Pasien {
     alamat: map['alamat'] ?? '',
   );
 }
+  factory Pasien.fromMap(Map<String, String> map) => Pasien(
+    id: int.tryParse(map['id'] ?? '') ?? 0,
+    nomorRm: map['nomor_rm'] ?? '',
+    nama: map['nama'] ?? '',
+    tanggalLahir: map['tanggal_lahir'] ?? '',
+    nomorTelepon: map['nomor_telepon'] ?? '',
+    alamat: map['alamat'] ?? '',
+  );
+}
