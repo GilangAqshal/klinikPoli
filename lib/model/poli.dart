@@ -4,3 +4,10 @@ class Poli {
 
   Poli({this.id, required this.namaPoli});
 }
+
+class Polis {
+  String? id;
+  String namaPoli;
+
+  Poli({this.id, required this.namaPoli});
+}
